@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local backups
+*.bak
+backups/
+.backup/
+*_backup_*
+
+# Editor & scratch files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+scratch/
